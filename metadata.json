@@ -1,0 +1,6 @@
+{
+  "name": "GitScope",
+  "description": "Plataforma interactiva para analizar estadísticas de GitHub en profundidad: contribuciones, rachas, horarios, lenguajes, repositorios y comparativas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
